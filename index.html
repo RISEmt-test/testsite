@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Public Inbox</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <h2>Inbox</h2>
+      <ul>
+        <li class="active">Inbox</li>
+        <li>Starred</li>
+        <li>Sent</li>
+      </ul>
+    </aside>
+
+    <!-- Main -->
+    <main class="main">
+      <header class="topbar">
+        <input type="text" id="search" placeholder="Search mail">
+      </header>
+
+      <div class="content">
+        <!-- Email list -->
+        <div class="email-list" id="emailList"></div>
+
+        <!-- Email viewer -->
+        <div class="email-view" id="emailView">
+          <h2>Select an email</h2>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
