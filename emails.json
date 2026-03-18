@@ -1,0 +1,14 @@
+[
+  {
+    "from": "alice@example.com",
+    "subject": "Welcome!",
+    "body": "Hello, this is your public inbox.",
+    "date": "2026-03-18"
+  },
+  {
+    "from": "bob@example.com",
+    "subject": "Test Email",
+    "body": "This is a test message.",
+    "date": "2026-03-17"
+  }
+]
